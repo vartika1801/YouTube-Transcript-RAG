@@ -20,6 +20,7 @@ A **Retrieval-Augmented Generation (RAG)** pipeline that allows you to **query Y
 ```bash
 pip install -q langchain langchain-core langchain-huggingface langchain-community \
                faiss-cpu torch tiktoken python-dotenv youtube-transcript-api
+```
 
 ---
 
