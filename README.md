@@ -32,3 +32,5 @@ pip install -q langchain langchain-core langchain-huggingface langchain-communit
 - **Frameworks & Libraries:** LangChain, LangChain-HuggingFace, LangChain-Community
 - **APIs:** YouTube Transcript API
 - **Environment & Tools:** Google Colab, Jupyter Notebook, Python-dotenv
+
+### The link for the Video Used : https://www.youtube.com/watch?v=Gfr50f6ZBvo
